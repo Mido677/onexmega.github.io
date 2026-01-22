@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OneXMega | Official Platform</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="OneXMega official platform with transparency, awareness and official betting channels.">
+<meta name="keywords" content="OneXMega, 1xBet, SpinBetter, MelBet, football predictions">
+<meta name="author" content="OneXMega">
+
+<style>
+:root{
+--bg:#0b0f19;
+--card:#11162a;
+--accent:#00f7ff;
+--text:#eaeaff;
+--danger:#ff4d4d;
+}
+
+*{
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+}
+
+header{
+padding:25px;
+text-align:center;
+border-bottom:1px solid #222;
+}
+
+header h1{
+margin:0;
+color:var(--accent);
+letter-spacing:3px;
+}
+
+header p{
+margin-top:8px;
+opacity:.9;
+}
+
+.lang button{
+margin:6px;
+padding:8px 14px;
+background:transparent;
+color:var(--accent);
+border:1px solid var(--accent);
+border-radius:6px;
+cursor:pointer;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:var(--card);
+padding:20px;
+border-radius:14px;
+margin-bottom:20px;
+}
+
+.warning{
+border:1px solid var(--danger);
+background:rgba(255,77,77,.08);
+}
+
+.warning h3{
+color:var(--danger);
+}
+
+.links a,.register a{
+display:block;
+padding:14px;
+margin:10px 0;
+background:#0e1430;
+border-radius:10px;
+color:var(--accent);
+text-decoration:none;
+border:1px solid #1a2140;
+}
+
+.register span{
+display:block;
+font-size:14px;
+opacity:.85;
+margin-top:6px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+opacity:.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ONEXMEGA</h1>
+<p id="sub">Official Transparency Platform</p>
+
+<div class="lang">
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('ar')">AR</button>
+</div>
+</header>
+
+<div class="container">
+
+<div class="card warning">
+<h3 id="wtitle">Important Warning</h3>
+<p id="wtext">
+Betting is for entertainment only. Never use money you need.
+Loss is more likely than profit. Full responsibility is on the user.
+</p>
+</div>
+
+<div class="card">
+<h3 id="rtitle">Religious Awareness</h3>
+<p id="rtext">
+Gambling is prohibited in Islam and morally rejected in Christianity.
+This platform is based on transparency, not deception.
+</p>
+</div>
+
+<div class="card links">
+<h3 id="ctitle">Official Channels</h3>
+
+<a href="https://t.me/onexmega_official" target="_blank">
+Telegram – 1xBet Scripts & Football Predictions
+</a>
+
+<a href="https://t.me/ArabfootballVIP" target="_blank">
+Telegram – SpinBetter Football Predictions
+</a>
+
+<a href="https://t.me/Arabicfootballl" target="_blank">
+Telegram – MelBet Football Predictions
+</a>
+
+<a href="https://youtube.com/@1xmega" target="_blank">
+YouTube – Official Main Channel
+</a>
+
+<a href="https://youtube.com/@1xmega1" target="_blank">
+YouTube – Official Supervisor Channel
+</a>
+
+<a href="https://www.instagram.com/1xmega" target="_blank">
+Instagram – Official Account
+</a>
+</div>
+
+<div class="card register">
+<h3 id="regtitle">Official Registration Links</h3>
+
+<a href="https://tinyurl.com/3wcesfkz" target="_blank">
+Register on 1xBet
+<span>Promo Codes: 1XMEGA1 – SPAR11 – MoEG</span>
+</a>
+
+<a href="https://redirspinner.com/2nsj?p=%2Fregistration%2F" target="_blank">
+Register on SpinBetter
+<span>Promo Codes: SPAR – 1XMEGA</span>
+</a>
+
+<p style="font-size:14px;opacity:.8;margin-top:10px">
+MelBet registration link & promo codes are available inside the official Telegram channel.
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 OneXMega – Transparency • Awareness • Responsibility
+</footer>
+
+<script>
+function setLang(lang){
+
+if(lang==="ar"){
+document.documentElement.lang="ar";
+document.getElementById("sub").innerText="منصة رسمية قائمة على الشفافية";
+document.getElementById("wtitle").innerText="تحذير هام";
+document.getElementById("wtext").innerText="المراهنات للترفيه فقط. لا تستخدم أموال تحتاجها. الخسارة واردة أكثر من الربح.";
+document.getElementById("rtitle").innerText="التوعية الدينية";
+document.getElementById("rtext").innerText="القمار محرم في الإسلام ومرفوض أخلاقيًا في المسيحية.";
+document.getElementById("ctitle").innerText="القنوات الرسمية";
+document.getElementById("regtitle").innerText="روابط التسجيل الرسمية";
+}
+
+if(lang==="en"){
+document.documentElement.lang="en";
+document.getElementById("sub").innerText="Official Transparency Platform";
+document.getElementById("wtitle").innerText="Important Warning";
+document.getElementById("wtext").innerText="Betting is for entertainment only. Never use money you need. Loss is more likely than profit.";
+document.getElementById("rtitle").innerText="Religious Awareness";
+document.getElementById("rtext").innerText="Gambling is prohibited in Islam and morally rejected in Christianity.";
+document.getElementById("ctitle").innerText="Official Channels";
+document.getElementById("regtitle").innerText="Official Registration Links";
+}
+
+}
+</script>
+
+</body>
+</html>
